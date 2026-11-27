@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beacon — Black Friday Deal Finder 2026</title>
+<meta name="description" content="24 real Black Friday and Cyber Monday deals, each checked against its store on 27 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <span class="beacon-mark" aria-hidden="true"><span class="beam"></span></span>
+      <div>
+        <h1>Beacon</h1>
+        <p class="tagline">Black Friday deal finder — the real cuts, checked by hand</p>
+      </div>
+    </div>
+    <div class="sale-window">
+      <span class="live-dot" aria-hidden="true"></span>
+      Black Friday 27 Nov &ndash; Cyber Monday 30 Nov 2026
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Sale summary">
+    <div class="stat"><strong id="stat-deals">&ndash;</strong><span>deals checked</span></div>
+    <div class="stat"><strong id="stat-avg">&ndash;</strong><span>average discount</span></div>
+    <div class="stat"><strong id="stat-save">&ndash;</strong><span>total savings if you bought one of each</span></div>
+    <div class="stat"><strong id="stat-lows">&ndash;</strong><span>at all-time lows</span></div>
+  </section>
+
+  <section class="toolbar" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="search-icon" aria-hidden="true">&#8981;</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store&hellip;" autocomplete="off">
+    </label>
+    <div class="chip-row" id="categories" role="group" aria-label="Category"></div>
+    <div class="select-row">
+      <label>Store
+        <select id="store-filter">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount %</option>
+          <option value="saving">Biggest cash saving</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+  </section>
+
+  <p class="result-line" id="result-line" aria-live="polite"></p>
+
+  <section id="view-list" aria-label="Deals">
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <h2>No deals match that search</h2>
+      <p>Try a different word, or clear a filter — every deal on this page is a real one we checked, so nothing is hidden on purpose.</p>
+      <button id="empty-reset" type="button">Clear search and filters</button>
+    </div>
+  </section>
+
+  <section id="view-detail" aria-label="Deal detail" hidden></section>
+
+  <section class="method" aria-label="How we check deals">
+    <h2>How a deal gets on this page</h2>
+    <ol>
+      <li><strong>Found, not invented.</strong> Every deal was read at its store or in a deals roundup that names the store and the price — never made up, never copied from another deal site.</li>
+      <li><strong>Checked today.</strong> All 24 prices were checked on Friday 27 November 2026 at 13:45 WIB. The check time is printed on every card.</li>
+      <li><strong>Judged honestly.</strong> A deal earns <em>New low</em> only when its price is the lowest the source has tracked; <em>Strong deal</em> means a genuine, large cut against the usual price. A small cut never gets a big badge.</li>
+      <li><strong>Prices move.</strong> A store can change a price or sell out. Always confirm the price at the store before you buy — the link on each card takes you straight there.</li>
+    </ol>
+    <p class="fineprint">Beacon is an independent guide, not affiliated with Amazon, Best Buy, Walmart, Target, Samsung, LG or any store named here. Store names and product names belong to their owners. Prices in US dollars.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Beacon &middot; Black Friday 2026 &middot; All prices checked 27 Nov 2026, 13:45 WIB</p>
+</footer>
+
+<script type="module" src="finder.js"></script>
+</body>
+</html>
