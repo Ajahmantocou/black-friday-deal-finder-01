@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/Ajahmantocou/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/Ajahmantocou/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-Beacon is a static Black Friday and Cyber Monday deal finder: 24 real deals, each checked against its store or a deals source that names the store on 27 November 2026, with the sale price, the usual price, the discount, a link to the product at the store, the time the price was checked, and an honest verdict on whether it is really a deal. Search and filter by category, store and discount; sort by biggest discount, biggest cash saving or lowest price; every deal opens a detail page with its evidence and the source that reported it.
+Beacon is a static Black Friday and Cyber Monday deal finder: 24 real deals, each checked against its store or a deals source that names the store on 27 November 2026, with the sale price, the usual price, the discount, a link to the product at the store, the time the price was checked, and an honest verdict on whether it is really a deal. Search and filter by category, store and discount; sort by biggest discount, biggest cash saving or lowest price; every deal opens a detail page with its evidence, the source that reported the price, and the same product at other stores where a second source confirmed the price.
+
+The 24 deals span 8 categories — Audio, TVs, Laptops, Wearables, Smart home, Home, Kitchen and Gaming — across Amazon, Best Buy, Walmart, Samsung and LG. Seven are at all-time lows; the average discount is 36% and buying one of each would save $4,674 against the usual prices.
 
 ## Run it
 
