@@ -1,0 +1,19 @@
+# black-friday-deal-finder-01
+
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Ajahmantocou/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Ajahmantocou/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
+Beacon is a static Black Friday and Cyber Monday deal finder: 24 real deals, each checked against its store or a deals source that names the store on 27 November 2026, with the sale price, the usual price, the discount, a link to the product at the store, the time the price was checked, and an honest verdict on whether it is really a deal. Search and filter by category, store and discount; sort by biggest discount, biggest cash saving or lowest price; every deal opens a detail page with its evidence and the source that reported it.
+
+## Run it
+
+```sh
+cd app && python3 -m http.server 8080
+```
+
+Then open http://localhost:8080 in a browser. The site is plain static files with no build step and makes no network request while it runs; the deals live in `app/deals.js`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
