@@ -16,6 +16,14 @@ cd app && python3 -m http.server 8080
 
 Then open http://localhost:8080 in a browser. The site is plain static files with no build step and makes no network request while it runs; the deals live in `app/deals.js`.
 
+## Tests
+
+```sh
+npm test
+```
+
+Deterministic unit tests (`tests/deal-math.test.mjs`, Node's built-in test runner, no dependencies) cover the pure deal arithmetic in `app/deal-math.js` (discount, cash saving, money formatting) and the data invariants behind the headline numbers above: every deal is a genuine sourced cut with a unique id, and the deal/category/all-time-low counts match this README.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>

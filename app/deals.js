@@ -3,8 +3,8 @@
 // which names the store and the price. `verdict` is our honest read:
 // "new-low" means the lowest price the source has tracked for the product,
 // "strong" means a genuine, large cut against the usual price. `alsoAt`
-// lists the same product at the same price at another store, where a
-// second source confirmed it. Nothing here is invented: a deal whose
+// lists the same product at the same or a lower price at another store,
+// where a second source confirmed it. Nothing here is invented: a deal whose
 // price no source showed was left out.
 
 export const CHECKED_AT = "2026-11-27T06:45:00Z";

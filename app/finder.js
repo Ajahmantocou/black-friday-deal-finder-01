@@ -2,6 +2,9 @@
 // The deals live in deals.js; this file only reads them and renders.
 
 import { deals, CHECKED_LABEL } from "./deals.js";
+import { discountOf, money, savingOf } from "./deal-math.js";
+
+export { discountOf, money, savingOf };
 
 const grid = document.getElementById("grid");
 const emptyBox = document.getElementById("empty");
@@ -15,18 +18,6 @@ const discountSelect = document.getElementById("discount-filter");
 const sortSelect = document.getElementById("sort");
 
 const state = { q: "", category: "", store: "", minDiscount: 0, sort: "discount" };
-
-export function discountOf(deal) {
-  return Math.round((1 - deal.price / deal.was) * 100);
-}
-
-export function savingOf(deal) {
-  return Math.round((deal.was - deal.price) * 100) / 100;
-}
-
-export function money(n) {
-  return "$" + n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
-}
 
 function verdictLabel(deal) {
   return deal.verdict === "new-low" ? "New low" : "Strong deal";
